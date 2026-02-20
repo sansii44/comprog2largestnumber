@@ -1,0 +1,23 @@
+def find_largest():
+    # Get user inputs
+    num_a = int(input("Enter your first number: "))
+    num_b = int(input("Enter your second number: "))
+    num_c = int(input("Enter your third number: "))
+    
+    # Find the largest number and its corresponding letter
+    if num_a >= num_b and num_a >= num_c:
+        largest = num_a
+        letter = "A"
+    elif num_b >= num_a and num_b >= num_c:
+        largest = num_b
+        letter = "B"
+    else:
+        largest = num_c
+        letter = "C"
+    
+    # Display result
+    print(f"Letter {letter} is the largest number with a value of {largest}")
+
+# Call the function
+find_largest()
+#End
